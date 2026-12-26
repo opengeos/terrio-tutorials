@@ -1,0 +1,66 @@
+name: docs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  merge_group:
+  # Pick up new videos every day.
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
+      - name: Check that the pages match the data
+        run: python3 scripts/build_pages.py --check
+      # New videos go straight to the site: they are not committed, so the cache keeps them
+      # between runs. When YouTube fails, so does the run, and the site stays as it is.
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: .cache/videos.json
+          key: videos-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: videos-
+      - name: Add new videos from YouTube
+        if: github.ref == 'refs/heads/main'
+        run: |
+          python3 scripts/sync_videos.py --cache .cache/videos.json
+          python3 scripts/build_pages.py
+          git diff --stat
+      - name: Build the site with Zensical
+        run: |
+          uv venv --python 3.12
+          uv pip install -r requirements_docs.txt
+          .venv/bin/zensical build --strict
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        with:
+          path: ./site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

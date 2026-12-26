@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "slug": "get-started",
+    "title": "Get started",
+    "summary": "Install terrio, learn how the command line is laid out, and take a first tour of geospatial data.",
+    "playlist": "PLOEcy5_Ernuo"
+  },
+  {
+    "number": 2,
+    "slug": "fundamentals",
+    "title": "Fundamentals",
+    "summary": "Preview and describe datasets, transform coordinates, and read remote or zipped files in place.",
+    "playlist": "PLbyXzMLi7IEM"
+  },
+  {
+    "number": 3,
+    "slug": "vector-data",
+    "title": "Vector data",
+    "summary": "Convert, query, clip, overlay, join and repair vector layers.",
+    "playlist": "PLTQVWYEjefGo"
+  },
+  {
+    "number": 4,
+    "slug": "prepare-rasters",
+    "title": "Prepare rasters",
+    "summary": "Inspect, crop, reproject and mosaic rasters, and publish them as COGs or web map tiles.",
+    "playlist": "PLI7aWVut4WV0"
+  },
+  {
+    "number": 5,
+    "slug": "analyze-rasters",
+    "title": "Analyze rasters",
+    "summary": "Band math, terrain, contours, viewsheds, zonal statistics and gridding.",
+    "playlist": "PLQf08dfkE6ac"
+  },
+  {
+    "number": 6,
+    "slug": "other-formats",
+    "title": "Other formats",
+    "summary": "Work with netCDF and Zarr arrays, lidar point clouds and hyperspectral images.",
+    "playlist": "PLDcdiz_C-17I"
+  },
+  {
+    "number": 7,
+    "slug": "automate",
+    "title": "Automate",
+    "summary": "Chain steps in a pipeline, and use terrio from Python, the browser or an AI agent.",
+    "playlist": "PLG9rqxvgmay8"
+  },
+  {
+    "number": 8,
+    "slug": "case-studies",
+    "title": "Case studies",
+    "summary": "Longer videos that solve a whole problem, from checking a data delivery to building a web map.",
+    "playlist": "PLUNcPQCNY94Q"
+  }
+]

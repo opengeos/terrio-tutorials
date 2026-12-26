@@ -1,0 +1,156 @@
+[project]
+site_name = "terrio Tutorials"
+site_description = "Short video tutorials for terrio, one task at a time"
+site_author = "opengeos"
+site_url = "https://tutorials.terrio.dev"
+repo_url = "https://github.com/opengeos/terrio-tutorials"
+repo_name = "opengeos/terrio-tutorials"
+copyright = "Copyright &copy; 2026 Qiusheng Wu"
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+  { "Home" = "index.md" },
+  # Written by scripts/build_pages.py: edit data/*.json instead.
+  # tutorials:start
+  { "1. Get started" = [
+    "get-started/index.md",
+    { "1.1 Get terrio: install, check and update" = "get-started/get-terrio-install-check-and-update.md" },
+    { "1.2 Find your way around the terrio command line" = "get-started/find-your-way-around-the-terrio-command-line.md" },
+    { "1.3 Other ways to use terrio: browser, Python and agents" = "get-started/other-ways-to-use-terrio-browser-python-and-agents.md" },
+    { "1.4 Your first tour of geospatial data" = "get-started/your-first-tour-of-geospatial-data.md" },
+  ] },
+  { "2. Fundamentals" = [
+    "fundamentals/index.md",
+    { "2.1 Preview rasters and vector layers" = "fundamentals/preview-rasters-and-vector-layers.md" },
+    { "2.2 Browse a dataset on a map with terrio view" = "fundamentals/browse-a-dataset-on-a-map-with-terrio-view.md" },
+    { "2.3 Which formats terrio reads and writes" = "fundamentals/which-formats-terrio-reads-and-writes.md" },
+    { "2.4 Summarize a dataset with terrio info" = "fundamentals/summarize-a-dataset-with-terrio-info.md" },
+    { "2.5 Describe and transform coordinate systems" = "fundamentals/describe-and-transform-coordinate-systems.md" },
+    { "2.6 Copy, rename and delete a whole dataset" = "fundamentals/copy-rename-and-delete-a-whole-dataset.md" },
+    { "2.7 Files and zip archives with terrio vsi" = "fundamentals/files-and-zip-archives-with-terrio-vsi.md" },
+    { "2.8 Read remote data with terrio without downloading it" = "fundamentals/read-remote-data-with-terrio-without-downloading-it.md" },
+  ] },
+  { "3. Vector data" = [
+    "vector-data/index.md",
+    { "3.1 Convert between vector formats" = "vector-data/convert-between-vector-formats.md" },
+    { "3.2 Turn a table with coordinates into points" = "vector-data/turn-a-table-with-coordinates-into-points.md" },
+    { "3.3 Convert and reproject at once" = "vector-data/convert-and-reproject-at-once.md" },
+    { "3.4 Validate a GeoPackage and see its tables" = "vector-data/validate-a-geopackage-and-see-its-tables.md" },
+    { "3.5 Find and repair invalid geometries" = "vector-data/find-and-repair-invalid-geometries.md" },
+    { "3.6 Check and repair polygon coverages" = "vector-data/check-and-repair-polygon-coverages.md" },
+    { "3.7 Query layers with SQL" = "vector-data/query-layers-with-sql.md" },
+    { "3.8 Clip a vector layer" = "vector-data/clip-a-vector-layer.md" },
+    { "3.9 Buffer and dissolve" = "vector-data/buffer-and-dissolve.md" },
+    { "3.10 Overlay layers" = "vector-data/overlay-layers.md" },
+    { "3.11 Centroids, hulls and parts" = "vector-data/centroids-hulls-and-parts.md" },
+    { "3.12 Simplify and densify geometries" = "vector-data/simplify-and-densify-geometries.md" },
+    { "3.13 Linear referencing along a route" = "vector-data/linear-referencing-along-a-route.md" },
+    { "3.14 Join and split datasets" = "vector-data/join-and-split-datasets.md" },
+    { "3.15 Create and edit a layer schema" = "vector-data/create-and-edit-a-layer-schema.md" },
+    { "3.16 Update one dataset from another" = "vector-data/update-one-dataset-from-another.md" },
+    { "3.17 Repack a GeoPackage" = "vector-data/repack-a-geopackage.md" },
+    { "3.18 Import INTERLIS data" = "vector-data/import-interlis-data.md" },
+  ] },
+  { "4. Prepare rasters" = [
+    "prepare-rasters/index.md",
+    { "4.1 Read pixel values" = "prepare-rasters/read-pixel-values.md" },
+    { "4.2 Check that a file reads completely" = "prepare-rasters/check-that-a-file-reads-completely.md" },
+    { "4.3 Compare two rasters" = "prepare-rasters/compare-two-rasters.md" },
+    { "4.4 Crop, resize and change the data type" = "prepare-rasters/crop-resize-and-change-the-data-type.md" },
+    { "4.5 Reproject a raster" = "prepare-rasters/reproject-a-raster.md" },
+    { "4.6 Mosaic several rasters" = "prepare-rasters/mosaic-several-rasters.md" },
+    { "4.7 Add raster overviews" = "prepare-rasters/add-raster-overviews.md" },
+    { "4.8 Turn a raster into a COG" = "prepare-rasters/turn-a-raster-into-a-cog.md" },
+    { "4.9 Validate a Cloud Optimized GeoTIFF" = "prepare-rasters/validate-a-cloud-optimized-geotiff.md" },
+    { "4.10 Raster indexes, GTI and catalogs" = "prepare-rasters/raster-indexes-gti-and-catalogs.md" },
+    { "4.11 Make XYZ web map tiles" = "prepare-rasters/make-xyz-web-map-tiles.md" },
+  ] },
+  { "5. Analyze rasters" = [
+    "analyze-rasters/index.md",
+    { "5.1 Band math and NDVI" = "analyze-rasters/band-math-and-ndvi.md" },
+    { "5.2 Reclassify raster values" = "analyze-rasters/reclassify-raster-values.md" },
+    { "5.3 Fill holes and clean up rasters" = "analyze-rasters/fill-holes-and-clean-up-rasters.md" },
+    { "5.4 Neighbourhood statistics and distances" = "analyze-rasters/neighbourhood-statistics-and-distances.md" },
+    { "5.5 Enhance contrast and blend images" = "analyze-rasters/enhance-contrast-and-blend-images.md" },
+    { "5.6 Hillshade, slope and aspect" = "analyze-rasters/hillshade-slope-and-aspect.md" },
+    { "5.7 Make contour lines" = "analyze-rasters/make-contour-lines.md" },
+    { "5.8 Viewshed analysis" = "analyze-rasters/viewshed-analysis.md" },
+    { "5.9 Raster to vector and back" = "analyze-rasters/raster-to-vector-and-back.md" },
+    { "5.10 Zonal statistics" = "analyze-rasters/zonal-statistics.md" },
+    { "5.11 Sample a raster at points" = "analyze-rasters/sample-a-raster-at-points.md" },
+    { "5.12 Grid points into a raster" = "analyze-rasters/grid-points-into-a-raster.md" },
+  ] },
+  { "6. Other formats" = [
+    "other-formats/index.md",
+    { "6.1 Multidimensional netCDF and Zarr arrays" = "other-formats/multidimensional-netcdf-and-zarr-arrays.md" },
+    { "6.2 Clean a lidar point cloud" = "other-formats/clean-a-lidar-point-cloud.md" },
+    { "6.3 Explore a hyperspectral image" = "other-formats/explore-a-hyperspectral-image.md" },
+  ] },
+  { "7. Automate" = [
+    "automate/index.md",
+    { "7.1 Forms in your browser with terrio ui" = "automate/forms-in-your-browser-with-terrio-ui.md" },
+    { "7.2 Chain steps with terrio pipeline" = "automate/chain-steps-with-terrio-pipeline.md" },
+    { "7.3 Use terrio from Python" = "automate/use-terrio-from-python.md" },
+    { "7.4 The terrio command catalog as JSON" = "automate/the-terrio-command-catalog-as-json.md" },
+    { "7.5 Connect AI agents to terrio with MCP" = "automate/connect-ai-agents-to-terrio-with-mcp.md" },
+    { "7.6 Try terrio in the browser playground" = "automate/try-terrio-in-the-browser-playground.md" },
+  ] },
+  { "8. Case studies" = [
+    "case-studies/index.md",
+    { "8.1 Can this data delivery be trusted? A terrio case study" = "case-studies/can-this-data-delivery-be-trusted-a-terrio-case-study.md" },
+    { "8.2 Prepare a data handover: a case study" = "case-studies/prepare-a-data-handover-a-case-study.md" },
+    { "8.3 Where is the vegetation downtown? NDVI" = "case-studies/where-is-the-vegetation-downtown-ndvi.md" },
+    { "8.4 What is the terrain like? Relief analysis" = "case-studies/what-is-the-terrain-like-relief-analysis.md" },
+    { "8.5 From image mosaic to web map" = "case-studies/from-image-mosaic-to-web-map.md" },
+    { "8.6 Which heritage lots are near a museum?" = "case-studies/which-heritage-lots-are-near-a-museum.md" },
+    { "8.7 Keep a neighbourhood layer up to date" = "case-studies/keep-a-neighbourhood-layer-up-to-date.md" },
+  ] },
+  # tutorials:end
+  { "terrio" = "https://terrio.dev" },
+  { "Web App" = "https://terrio.dev/web/" },
+  { "YouTube Channel" = "https://www.youtube.com/@TerraPipe" },
+]
+
+[project.theme]
+custom_dir = "overrides"
+logo = "https://terrio.dev/assets/logo.svg"
+favicon = "https://terrio.dev/assets/favicon.png"
+features = [
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.top",
+  "search.highlight",
+]
+
+[project.theme.icon]
+repo = "fontawesome/brands/github"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "teal"
+accent = "deep orange"
+toggle.icon = "material/toggle-switch-off-outline"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "teal"
+accent = "deep orange"
+toggle.icon = "material/toggle-switch"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.toc]
+permalink = true
+
+[[project.extra.social]]
+icon = "fontawesome/brands/youtube"
+link = "https://www.youtube.com/@TerraPipe"
+name = "TerraPipe on YouTube"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/opengeos/terrio"
+name = "terrio on GitHub"
