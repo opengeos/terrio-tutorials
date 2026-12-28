@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/gYLrbRD7yTA/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/gYLrbRD7yTA" title="Reproject a raster with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 4: Prepare rasters](index.md) · Lesson 4.5 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/gYLrbRD7yTA)
+[Module 4: Prepare rasters](index.md) · Lesson 4.5 · 0:51 · 2026-12-23 · [Watch on YouTube](https://youtu.be/gYLrbRD7yTA)
 
 Reproject a raster with warp: target system, pixel size, resampling, extent and cutline. You will move a terrain raster to metres, choose the pixel size and cut it to your study area.
 
@@ -32,3 +32,8 @@ Cadastral sectors (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/re
 Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/16>
 
 Thanks to UAECD (Bogotá Cadastre) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

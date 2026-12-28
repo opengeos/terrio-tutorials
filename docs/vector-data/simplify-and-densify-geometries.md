@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/0h61dnxOEWI/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/0h61dnxOEWI" title="Simplify and densify geometries with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.12 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/0h61dnxOEWI)
+[Module 3: Vector data](index.md) · Lesson 3.12 · 0:51 · 2026-12-23 · [Watch on YouTube](https://youtu.be/0h61dnxOEWI)
 
 Simplify geometries with fewer vertices, or densify them, and compare the results. You will try several tolerances on the streets and see how much detail you can drop before the shape changes.
 
@@ -32,3 +32,8 @@ Streets (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/service
 Cadastral sectors (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/3>
 
 Thanks to UAECD (Bogotá Cadastre) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

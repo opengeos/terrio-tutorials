@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/MJduqjtydKw/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/MJduqjtydKw" title="Read remote data with terrio without downloading it" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Fundamentals](index.md) · Lesson 2.8 · 0:51 · 2026-12-23 · [Watch on YouTube](https://youtu.be/MJduqjtydKw)
+[Module 2: Fundamentals](index.md) · Lesson 2.8 · 0:52 · 2026-12-23 · [Watch on YouTube](https://youtu.be/MJduqjtydKw)
 
 Read a large Cloud Optimized GeoTIFF over HTTPS and fetch only the part you need, without downloading the whole file. You will cut only Bogotá out of a tile stored in the cloud and query it pixel by pixel.
 
@@ -37,3 +37,8 @@ Heritage lots (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co
 Copernicus DEM GLO-30 tile: <https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N04_00_W075_00_DEM/Copernicus_DSM_COG_10_N04_00_W075_00_DEM.tif>
 
 Thanks to UAECD (Bogotá Cadastre), the Culture, Recreation and Sport Secretariat (SCRD) and the European Union and ESA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

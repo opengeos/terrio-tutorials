@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/oiogVRFVOvU/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/oiogVRFVOvU" title="Clip a vector layer with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.8 · 0:48 · 2026-12-23 · [Watch on YouTube](https://youtu.be/oiogVRFVOvU)
+[Module 3: Vector data](index.md) · Lesson 3.8 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/oiogVRFVOvU)
 
 Clip a vector layer by a rectangle, a WKT polygon or another layer. You will cut lots and streets with a box, a polygon or a neighbourhood taken from another layer.
 
@@ -40,3 +40,8 @@ Museums (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co/arcgi
 Parks (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/17>
 
 Thanks to UAECD (Bogotá Cadastre), the Culture, Recreation and Sport Secretariat (SCRD) and the Education Secretariat (SED) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

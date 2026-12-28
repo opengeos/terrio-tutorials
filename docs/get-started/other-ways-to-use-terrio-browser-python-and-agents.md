@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/-aNzeePIK8M/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/-aNzeePIK8M" title="Other ways to use terrio: browser, Python and agents" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 1: Get started](index.md) · Lesson 1.3 · 0:56 · 2026-12-23 · [Watch on YouTube](https://youtu.be/-aNzeePIK8M)
+[Module 1: Get started](index.md) · Lesson 1.3 · 0:57 · 2026-12-23 · [Watch on YouTube](https://youtu.be/-aNzeePIK8M)
 
 terrio is more than a command line. See the local web interface, the Web App and the browser playground, plus Python, JavaScript, Rust and AI agents through MCP. You will run commands from forms in your browser and see where terrio fits in your own code.
 
@@ -41,3 +41,8 @@ Heritage lots (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co
 Streets (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/9>
 
 Thanks to UAECD (Bogotá Cadastre) and the Culture, Recreation and Sport Secretariat (SCRD) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

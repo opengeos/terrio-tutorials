@@ -27,3 +27,8 @@ Try terrio in the browser playground, with sample data and nothing to install. Y
 ## Links
 
 - Playground: <https://terrio.dev/playground/>
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

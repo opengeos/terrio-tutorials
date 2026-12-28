@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/vsaLArZ6fs8/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/vsaLArZ6fs8" title="Check that a file reads completely with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 4: Prepare rasters](index.md) · Lesson 4.2 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/vsaLArZ6fs8)
+[Module 4: Prepare rasters](index.md) · Lesson 4.2 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/vsaLArZ6fs8)
 
 Make sure a file can be read completely, not just its header, with check. You will catch a truncated file that the header alone would not reveal.
 
@@ -32,3 +32,8 @@ Streets (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/service
 Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/16>
 
 Thanks to UAECD (Bogotá Cadastre) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

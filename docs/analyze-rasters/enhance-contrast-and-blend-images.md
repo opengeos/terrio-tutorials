@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/uIjpGb4wwms/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/uIjpGb4wwms" title="Enhance contrast and blend images with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 5: Analyze rasters](index.md) · Lesson 5.5 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/uIjpGb4wwms)
+[Module 5: Analyze rasters](index.md) · Lesson 5.5 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/uIjpGb4wwms)
 
 Improve the contrast of an image and blend colour relief with hillshade. You will stretch the contrast of a photo and combine relief colour with shade in several ways.
 
@@ -32,3 +32,8 @@ Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogo
 Orthophoto 2025 (Catastro Bogotá): <https://serviciosgis.catastrobogota.gov.co/image/rest/services/imagenesfunciones/orthourbana2025funcion/ImageServer>
 
 Thanks to UAECD (Bogotá Cadastre) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

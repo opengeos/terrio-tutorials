@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/RkjJjjFogKs/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/RkjJjjFogKs" title="Use terrio from Python" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 7: Automate](index.md) · Lesson 7.3 · 0:48 · 2026-12-23 · [Watch on YouTube](https://youtu.be/RkjJjjFogKs)
+[Module 7: Automate](index.md) · Lesson 7.3 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/RkjJjjFogKs)
 
 Use terrio from Python: rasters as NumPy arrays, vector layers as columns or dictionaries, and conversions. You will read a raster into NumPy, save the result and reproject a vector layer from your code.
 
@@ -36,3 +36,8 @@ Heritage lots (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co
 Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/16>
 
 Thanks to UAECD (Bogotá Cadastre) and the Culture, Recreation and Sport Secretariat (SCRD) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

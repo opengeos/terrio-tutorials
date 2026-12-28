@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/5ugXg5lNIA4/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/5ugXg5lNIA4" title="Can this data delivery be trusted? A terrio case study" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 8: Case studies](index.md) · Lesson 8.1 · 4:05 · 2026-12-25 · [Watch on YouTube](https://youtu.be/5ugXg5lNIA4)
+[Module 8: Case studies](index.md) · Lesson 8.1 · 4:06 · 2026-12-25 · [Watch on YouTube](https://youtu.be/5ugXg5lNIA4)
 
 A delivery of six files arrives: before calculating anything with them, check with terrio that they read in full, say what they are and make sense. You will check files, read their fields, coordinate systems and bands, look for empty, repeated and out-of-range values, and find and repair invalid geometries.
 
@@ -56,3 +56,8 @@ Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogo
 Orthophoto 2025 (Catastro Bogotá): <https://serviciosgis.catastrobogota.gov.co/image/rest/services/imagenesfunciones/orthourbana2025funcion/ImageServer>
 
 Thanks to UAECD (Bogotá Cadastre), the Culture, Recreation and Sport Secretariat (SCRD) and the Education Secretariat (SED) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

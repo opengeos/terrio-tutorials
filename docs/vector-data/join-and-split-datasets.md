@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/DeDLG4ob7sU/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/DeDLG4ob7sU" title="Join and split datasets with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.14 · 0:51 · 2026-12-23 · [Watch on YouTube](https://youtu.be/DeDLG4ob7sU)
+[Module 3: Vector data](index.md) · Lesson 3.14 · 0:52 · 2026-12-23 · [Watch on YouTube](https://youtu.be/DeDLG4ob7sU)
 
 Split a dataset into several files by a field or a size limit, and join them back together. You will split lots into files by their use and put all 3881 back together.
 
@@ -35,3 +35,8 @@ Lot use, official layer (UAECD): <https://serviciosgis.catastrobogota.gov.co/arc
 Heritage lots (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/recreaciondeporte/bienesinterescultural/MapServer/1>
 
 Thanks to UAECD (Bogotá Cadastre) and the Culture, Recreation and Sport Secretariat (SCRD) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

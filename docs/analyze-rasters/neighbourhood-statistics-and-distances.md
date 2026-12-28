@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/nuzyv3ZcIyY/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/nuzyv3ZcIyY" title="Neighbourhood statistics and distances with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 5: Analyze rasters](index.md) · Lesson 5.4 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/nuzyv3ZcIyY)
+[Module 5: Analyze rasters](index.md) · Lesson 5.4 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/nuzyv3ZcIyY)
 
 Neighbourhood filters and distance maps: smooth, detect edges, measure texture and proximity. You will filter an orthophoto and measure how far every pixel is from a road.
 
@@ -33,3 +33,8 @@ Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogo
 Orthophoto 2025 (Catastro Bogotá): <https://serviciosgis.catastrobogota.gov.co/image/rest/services/imagenesfunciones/orthourbana2025funcion/ImageServer>
 
 Thanks to UAECD (Bogotá Cadastre) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }
