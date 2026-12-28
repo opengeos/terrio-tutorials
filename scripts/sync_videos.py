@@ -293,9 +293,20 @@ def main():
         feeds = [f"channel_id={CHANNEL_ID}", *(f"playlist_id={p['id']}" for p in playlists)]
         for feed in feeds:
             details.update(read_feed(feed))
+
+    def read(video_id):
+        try:
+            return describe(video_id)
+        except subprocess.CalledProcessError:
+            # A new video still fails the run: it may replace one whose page would go.
+            if video_id not in known:
+                raise
+            print(f"::warning::Could not read https://www.youtube.com/watch?v={video_id}")
+            return None
+
     with ThreadPoolExecutor(WORKERS) as pool:
         older = [i for i in wanted if i not in details]
-        details.update(zip(older, pool.map(describe, older)))
+        details.update(zip(older, pool.map(read, older)))
     # A cut description never replaces one that is already known.
     fetched = [
         i for i in wanted if details[i] and not (i in known and POINTER in details[i][0])
@@ -305,9 +316,13 @@ def main():
     # Of two listed videos with one number, the page shows the one listed first (the newer).
     shown, seen = [], set()
     for i in listed:
-        # The channel's number, so that a moved video that could not be read is not dropped.
-        number = lesson_number(listed[i]["title"]) if i in known else None
-        if number and number not in seen:
+        if i not in known:
+            continue
+        number = lesson_number(listed[i]["title"])
+        # A moved video that could not be read keeps its old entry and claims no number.
+        if (known[i]["module"], known[i]["lesson"]) != number:
+            shown.append(known[i])
+        elif number not in seen:
             seen.add(number)
             shown.append(known[i])
     # A video whose lesson number is still shown was replaced, not lost.
