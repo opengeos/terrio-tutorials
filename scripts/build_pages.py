@@ -203,11 +203,16 @@ def video_page(module, video):
         page += "\n## In this video\n\n" + "".join(f"- {markdown(step)}\n" for step in steps)
     if links:
         page += "\n## Links\n\n" + "".join(f"- {markdown(link)}\n" for link in links)
+    # The author's signature goes last in small print, outside the data credits.
+    signature = [p for p in credits if p.startswith("Made by ")]
+    credits = [p for p in credits if p not in signature]
     if credits:
         page += "\n## Data and credits\n\n" + "\n\n".join(
             markdown(p).replace("\n", "<br>\n") for p in credits
         )
         page += "\n"
+    for paragraph in signature:
+        page += "\n" + markdown(paragraph).replace("\n", "<br>\n") + "\n{ .made-by }\n"
     return page
 
 
