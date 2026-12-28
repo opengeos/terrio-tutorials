@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/H65f9bAflSQ/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/H65f9bAflSQ" title="Query layers with SQL in terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.7 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/H65f9bAflSQ)
+[Module 3: Vector data](index.md) · Lesson 3.7 · 0:51 · 2026-12-23 · [Watch on YouTube](https://youtu.be/H65f9bAflSQ)
 
 Query vector layers with SQL: filter, group, sort and compute areas. You will filter lots, count them by use, rank the largest and calculate areas in square metres.
 
@@ -35,3 +35,8 @@ Lot use, official layer (UAECD): <https://serviciosgis.catastrobogota.gov.co/arc
 Heritage lots (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/recreaciondeporte/bienesinterescultural/MapServer/1>
 
 Thanks to UAECD (Bogotá Cadastre) and the Culture, Recreation and Sport Secretariat (SCRD) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

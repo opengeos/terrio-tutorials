@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/voskqM66Tok/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/voskqM66Tok" title="Repack a GeoPackage with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.17 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/voskqM66Tok)
+[Module 3: Vector data](index.md) · Lesson 3.17 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/voskqM66Tok)
 
 Recover space in a GeoPackage after deleting data with gpkg-repack. You will delete a layer, see that the file does not shrink, and compact it in place.
 
@@ -36,3 +36,8 @@ Heritage lots (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co
 Streets (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/9>
 
 Thanks to UAECD (Bogotá Cadastre) and the Culture, Recreation and Sport Secretariat (SCRD) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

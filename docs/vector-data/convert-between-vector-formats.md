@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/waEQxvHsxWg/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/waEQxvHsxWg" title="Convert between vector formats with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.1 · 0:47 · 2026-12-23 · [Watch on YouTube](https://youtu.be/waEQxvHsxWg)
+[Module 3: Vector data](index.md) · Lesson 3.1 · 0:48 · 2026-12-23 · [Watch on YouTube](https://youtu.be/waEQxvHsxWg)
 
 Convert between GeoJSON, GeoPackage, FlatGeobuf, GeoParquet, Shapefile and CSV. You will move one layer between formats, compare their sizes and see what each one keeps or loses.
 
@@ -39,3 +39,8 @@ Museums (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co/arcgi
 Parks (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/17>
 
 Thanks to UAECD (Bogotá Cadastre), the Culture, Recreation and Sport Secretariat (SCRD) and the Education Secretariat (SED) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

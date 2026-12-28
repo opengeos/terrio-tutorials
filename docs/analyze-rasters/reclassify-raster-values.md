@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/b_Fy6Oe3vRg/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/b_Fy6Oe3vRg" title="Reclassify raster values with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 5: Analyze rasters](index.md) · Lesson 5.2 · 0:52 · 2026-12-23 · [Watch on YouTube](https://youtu.be/b_Fy6Oe3vRg)
+[Module 5: Analyze rasters](index.md) · Lesson 5.2 · 0:53 · 2026-12-23 · [Watch on YouTube](https://youtu.be/b_Fy6Oe3vRg)
 
 Group raster values into classes with reclassify, using rules from the command line or a file. You will turn heights into four classes, read rules from a file and count the pixels in each class.
 
@@ -31,3 +31,8 @@ La Candelaria, Bogotá. Terrain, from the open map services of Catastro Bogotá 
 Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/16>
 
 Thanks to UAECD (Bogotá Cadastre) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

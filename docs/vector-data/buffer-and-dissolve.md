@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/UsDyuaCRXSg/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/UsDyuaCRXSg" title="Buffer and dissolve with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.9 · 0:48 · 2026-12-23 · [Watch on YouTube](https://youtu.be/UsDyuaCRXSg)
+[Module 3: Vector data](index.md) · Lesson 3.9 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/UsDyuaCRXSg)
 
 Build buffers around lines, points and polygons, and dissolve overlapping shapes. You will draw distance bands around streets and points, and merge what overlaps by neighbourhood.
 
@@ -40,3 +40,8 @@ Museums (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co/arcgi
 Parks (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/17>
 
 Thanks to UAECD (Bogotá Cadastre), the Culture, Recreation and Sport Secretariat (SCRD) and the Education Secretariat (SED) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

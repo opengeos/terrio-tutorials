@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/jUmQ2IJtCio/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/jUmQ2IJtCio" title="Hillshade, slope and aspect with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 5: Analyze rasters](index.md) · Lesson 5.6 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/jUmQ2IJtCio)
+[Module 5: Analyze rasters](index.md) · Lesson 5.6 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/jUmQ2IJtCio)
 
 Read the terrain: hillshade, slope, aspect and ruggedness. You will move the sun, exaggerate the relief and map how steep each pixel is and which way it faces.
 
@@ -31,3 +31,8 @@ La Candelaria, Bogotá. Terrain, from the open map services of Catastro Bogotá 
 Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/16>
 
 Thanks to UAECD (Bogotá Cadastre) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

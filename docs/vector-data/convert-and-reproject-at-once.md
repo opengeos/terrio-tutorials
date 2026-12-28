@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/4YFYt8sTRoU/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/4YFYt8sTRoU" title="Convert and reproject at once with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.3 · 0:48 · 2026-12-23 · [Watch on YouTube](https://youtu.be/4YFYt8sTRoU)
+[Module 3: Vector data](index.md) · Lesson 3.3 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/4YFYt8sTRoU)
 
 Convert and reproject in one step, and understand the difference between --t-srs, --s-srs and --a-srs. You will move a layer to a national grid and back, and learn when to declare a system instead of transforming.
 
@@ -34,3 +34,8 @@ Museums (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co/arcgi
 Parks (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/17>
 
 Thanks to UAECD (Bogotá Cadastre), the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/FuvSDxjaLo0/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/FuvSDxjaLo0" title="Crop, resize and change the data type with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 4: Prepare rasters](index.md) · Lesson 4.4 · 0:51 · 2026-12-23 · [Watch on YouTube](https://youtu.be/FuvSDxjaLo0)
+[Module 4: Prepare rasters](index.md) · Lesson 4.4 · 0:52 · 2026-12-23 · [Watch on YouTube](https://youtu.be/FuvSDxjaLo0)
 
 Crop, resize, pick bands and change the data type of a raster with translate. You will cut a window, scale the values, combine bands and change the pixel size.
 
@@ -32,3 +32,8 @@ Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogo
 Orthophoto 2025 (Catastro Bogotá): <https://serviciosgis.catastrobogota.gov.co/image/rest/services/imagenesfunciones/orthourbana2025funcion/ImageServer>
 
 Thanks to UAECD (Bogotá Cadastre) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

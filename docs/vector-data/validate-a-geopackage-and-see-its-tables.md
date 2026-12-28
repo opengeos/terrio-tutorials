@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/RRue4x7p924/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/RRue4x7p924" title="Validate a GeoPackage and see its tables with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.4 · 0:45 · 2026-12-23 · [Watch on YouTube](https://youtu.be/RRue4x7p924)
+[Module 3: Vector data](index.md) · Lesson 3.4 · 0:46 · 2026-12-23 · [Watch on YouTube](https://youtu.be/RRue4x7p924)
 
 Check that a GeoPackage follows the standard and see the tables and rows inside it. You will run the checks, read the report and look at the tables and rows of the file.
 
@@ -33,3 +33,8 @@ Museums (Culture Secretariat): <https://serviciosgis.catastrobogota.gov.co/arcgi
 Parks (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/17>
 
 Thanks to UAECD (Bogotá Cadastre), the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/BgFZlIaZApM/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/BgFZlIaZApM" title="Turn a table with coordinates into points with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Vector data](index.md) · Lesson 3.2 · 0:48 · 2026-12-23 · [Watch on YouTube](https://youtu.be/BgFZlIaZApM)
+[Module 3: Vector data](index.md) · Lesson 3.2 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/BgFZlIaZApM)
 
 Turn a table with coordinates into a point layer with make-point, assign its CRS and load it into a GeoPackage. You will build the geometry from X, Y and Z columns, assign its coordinate system and add rows to the layer.
 
@@ -35,3 +35,8 @@ Parks (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/
 Cadastral sectors (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/3>
 
 Thanks to UAECD (Bogotá Cadastre), the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

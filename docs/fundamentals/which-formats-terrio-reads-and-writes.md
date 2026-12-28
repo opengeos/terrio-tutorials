@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/RR_emnm6R7k/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/RR_emnm6R7k" title="Which formats terrio reads and writes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Fundamentals](index.md) · Lesson 2.3 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/RR_emnm6R7k)
+[Module 2: Fundamentals](index.md) · Lesson 2.3 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/RR_emnm6R7k)
 
 Which formats can terrio read and write, and what is that file in your folder? Use formats and identify. You will list the supported formats and name every file in a folder by reading its content, not its extension.
 
@@ -36,3 +36,8 @@ Parks (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/
 Contour lines, source of the terrain (UAECD): <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/mapa_base_3857/MapServer/16>
 
 Thanks to UAECD (Bogotá Cadastre), the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

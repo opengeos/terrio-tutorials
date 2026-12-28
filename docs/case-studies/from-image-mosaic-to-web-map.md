@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/V5cTkT9rU-w/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/V5cTkT9rU-w" title="From image mosaic to web map with terrio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 8: Case studies](index.md) · Lesson 8.5 · 4:14 · 2026-12-25 · [Watch on YouTube](https://youtu.be/V5cTkT9rU-w)
+[Module 8: Case studies](index.md) · Lesson 8.5 · 4:15 · 2026-12-25 · [Watch on YouTube](https://youtu.be/V5cTkT9rU-w)
 
 Four pieces of an aerial image must end up as a web map: join them, check nothing was lost and publish the result with terrio. You will build a mosaic, compare it with the original, reproject to Web Mercator, write a Cloud Optimized GeoTIFF and cut web tiles with a viewer page.
 
@@ -52,3 +52,8 @@ La Candelaria, Bogotá. The 2025 orthophoto, from the open map services of Catas
 Orthophoto 2025 (Catastro Bogotá): <https://serviciosgis.catastrobogota.gov.co/image/rest/services/imagenesfunciones/orthourbana2025funcion/ImageServer>
 
 Thanks to UAECD (Bogotá Cadastre) for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }
